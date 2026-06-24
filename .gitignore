@@ -1,0 +1,23 @@
+# Laravel
+laravel/vendor/
+laravel/node_modules/
+laravel/.env
+
+# Laravel cache
+laravel/storage/logs/*
+laravel/bootstrap/cache/*.php
+
+# Python
+flask/venv/
+flask/__pycache__/
+*.pyc
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# VSCode
+.vscode/
+
+# Tensorflow models
+flask/*.keras
